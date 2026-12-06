@@ -2,9 +2,7 @@
 create table if not exists public.reactions (
   id bigint generated always as identity primary key,
   artwork_id text not null check (artwork_id in (
-    'photo-night',
-    'animation-short',
-    'poster',
+    'ddareungi-mate',
     'kart3d'
   )),
   created_at timestamptz not null default now()

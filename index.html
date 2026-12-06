@@ -231,23 +231,43 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:14px;text-align:center}
 </div></section>
 
 <section id="project"><div class="wrap">
-  <h2>프로젝트 · 3D 카트 레이서</h2>
-  <p>웹 브라우저에서 바로 즐기는 3D 카트 레이싱 게임을 직접 만들었습니다. 코스 주행, 드리프트로 부스터 충전, 아이템, AI 상대와의 3랩 레이스를 담았습니다. 설치 없이 키보드로 플레이할 수 있습니다.</p>
-  <div class="card proj-card">
-    <div class="proj-body">
-      <h3>미니 카트 레이서 3D</h3>
-      <p>Three.js로 만든 웹 3D 게임입니다. 조작: ↑가속 ↓브레이크 ←→조향 Shift드리프트 Space부스터 Ctrl/X아이템 C시점 R재시작.</p>
-      <div class="proj-tags">
-        <span class="tag">Three.js</span>
-        <span class="tag">WebGL</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">3D 그래픽</span>
+  <h2>프로젝트</h2>
+  <p>직접 만들며 배운 결과물들입니다. 팀으로 개발 중인 서비스와 혼자 만든 웹 게임을 함께 소개합니다.</p>
+  <div class="grid">
+    <div class="card proj-card">
+      <div class="proj-body">
+        <h3>🚲 DDareungi Mate</h3>
+        <p>서울 따릉이 이용자를 위한 통합 스마트 자전거 플랫폼입니다. 주변 대여소의 실시간 자전거·거치대 현황과 추천 대여소, 지도, 날씨·라이딩 적합도, 자전거 신고, 라이딩 기록·챌린지를 한 앱에서 다룹니다. 2인 팀 프로젝트로 개발 중이며, 저는 디자인 검토와 테스트·오류 수정을 맡고 있습니다.</p>
+        <div class="proj-tags">
+          <span class="tag">React</span>
+          <span class="tag">AWS Amplify</span>
+          <span class="tag">DynamoDB</span>
+          <span class="tag">실시간 API</span>
+          <span class="tag">팀 프로젝트</span>
+        </div>
+        <div class="proj-actions">
+          <a class="btn" href="https://main.d29kpg04296lyl.amplifyapp.com/" target="_blank" rel="noopener">▶ 앱 열어보기</a>
+          <a class="btn ghost" href="https://alder-sphere-e27.notion.site/DDareungi-Mate-427cd1913ba781318e61c1484290dfd1" target="_blank" rel="noopener">개발 기록 보기</a>
+        </div>
+        <p class="proj-note">※ 서울 따릉이·날씨 실시간 데이터를 사용합니다. 현재 개발 진행 중인 프로젝트입니다.</p>
       </div>
-      <div class="proj-actions">
-        <a class="btn" href="kart3d.html" target="_blank" rel="noopener">▶ 새 탭에서 플레이</a>
-        <a class="btn ghost" href="https://github.com/hyunjun0210/hyunjun0210.github.io/blob/main/kart3d.html" target="_blank" rel="noopener">소스 코드 보기</a>
+    </div>
+    <div class="card proj-card">
+      <div class="proj-body">
+        <h3>🏎 미니 카트 레이서 3D</h3>
+        <p>웹 브라우저에서 바로 즐기는 3D 카트 레이싱 게임입니다. 코스 주행, 드리프트 부스터, 아이템, AI 상대와의 3랩 레이스를 담았습니다. 조작: ↑가속 ↓브레이크 ←→조향 Shift드리프트 Space부스터 Ctrl/X아이템 C시점 R재시작.</p>
+        <div class="proj-tags">
+          <span class="tag">Three.js</span>
+          <span class="tag">WebGL</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">3D 그래픽</span>
+        </div>
+        <div class="proj-actions">
+          <a class="btn" href="kart3d.html" target="_blank" rel="noopener">▶ 새 탭에서 플레이</a>
+          <a class="btn ghost" href="https://github.com/hyunjun0210/hyunjun0210.github.io/blob/main/kart3d.html" target="_blank" rel="noopener">소스 코드 보기</a>
+        </div>
+        <p class="proj-note">※ 키보드 조작이 필요하여 PC 환경을 권장합니다. 사용한 오픈소스: <a href="https://threejs.org" target="_blank" rel="noopener">Three.js</a> (r128).</p>
       </div>
-      <p class="proj-note">※ 키보드 조작이 필요하여 PC 환경을 권장합니다. 사용한 오픈소스: <a href="https://threejs.org" target="_blank" rel="noopener">Three.js</a> (r128).</p>
     </div>
   </div>
 </div></section>
@@ -256,20 +276,8 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:14px;text-align:center}
   <h2>작품 응원 보드</h2>
   <p>마음에 드는 작품을 응원해 주세요. 응원 횟수는 모든 방문자의 누적 횟수이며, 중복 참여가 가능합니다.</p>
   <div class="cheer-list" aria-live="polite">
-    <article class="cheer-card" data-artwork="photo-night">
-      <h3>야경 사진</h3><p>밤의 도시 풍경을 담은 사진 작품입니다.</p>
-      <p class="cheer-count">응원 <span>불러오는 중</span>회</p>
-      <p class="cheer-latest">최근 응원 <time>—</time></p>
-      <button class="cheer-button" type="button">응원하기</button>
-    </article>
-    <article class="cheer-card" data-artwork="animation-short">
-      <h3>짧은 애니메이션</h3><p>몇 초 길이의 짧은 움직임을 만든 영상 작품입니다.</p>
-      <p class="cheer-count">응원 <span>불러오는 중</span>회</p>
-      <p class="cheer-latest">최근 응원 <time>—</time></p>
-      <button class="cheer-button" type="button">응원하기</button>
-    </article>
-    <article class="cheer-card" data-artwork="poster">
-      <h3>포스터</h3><p>메시지를 담아 디자인한 그래픽 포스터 작품입니다.</p>
+    <article class="cheer-card" data-artwork="ddareungi-mate">
+      <h3>DDareungi Mate</h3><p>서울 따릉이 통합 스마트 자전거 플랫폼(팀 프로젝트)입니다.</p>
       <p class="cheer-count">응원 <span>불러오는 중</span>회</p>
       <p class="cheer-latest">최근 응원 <time>—</time></p>
       <button class="cheer-button" type="button">응원하기</button>

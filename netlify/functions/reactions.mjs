@@ -1,7 +1,5 @@
 const ARTWORK_IDS = new Set([
-  "photo-night",
-  "animation-short",
-  "poster",
+  "ddareungi-mate",
   "kart3d",
 ]);
 
